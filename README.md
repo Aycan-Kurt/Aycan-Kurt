@@ -6,7 +6,7 @@
 
 I enjoy building software that combines technical functionality with engaging user experiences.
 
-My projects range from interactive browser environments to API-driven applications and backend systems. I’m particularly interested in how good architecture and thoughtful design can make complex software feel simple to use.
+My work spans interactive frontend applications, backend systems, and AI-related projects. I'm interested in understanding how software works beneath the interface — and how thoughtful engineering decisions shape the experience people have with it.
 
 ---
 
@@ -14,33 +14,33 @@ My projects range from interactive browser environments to API-driven applicatio
 
 ### AyOS — A Portfolio That Behaves Like a Desktop
 
-**Interactive Web Application · HTML / CSS / JavaScript**
+**HTML · CSS · JavaScript**
 
-Rather than presenting my work through a traditional portfolio layout, AyOS uses a desktop-inspired interface.
+An interactive personal portfolio designed around a desktop operating system rather than a traditional website.
 
-It brings together draggable application windows, project showcases, productivity features, and playable mini-games within a single browser experience.
+It brings together draggable windows, project showcases, productivity tools, and playable mini-games.
 
-**Engineering focus:** DOM interactions, window management, UI state, reusable frontend logic, and cohesive interface design.
+**Engineering focus:** DOM interactions, window management, UI state, and interactive interface design.
 
-[Explore AyOS](https://ayos-portfolio-jet.vercel.app) · [Source Code](https://github.com/Aycan-Kurt/ayos-portfolio)
+[Live Application](https://ayos-portfolio-jet.vercel.app) · [Source Code](https://github.com/Aycan-Kurt/ayos-portfolio)
 
 ### Westeros Wiki — Exploring a World Through Data
 
-**React Application · Tailwind CSS / REST APIs**
+**React · Tailwind CSS · REST APIs**
 
 An interactive encyclopedia for the Game of Thrones universe, built around publicly available API data.
 
-Beyond browsing characters, houses, and books, the application includes an interactive Westeros atlas, house comparisons, and a reading experience designed around physical books.
+The application combines character records, noble houses, books, an interactive atlas, and house comparisons.
 
-**Engineering focus:** API integration, client-side routing, asynchronous state management, data identity matching, and responsive interfaces.
+**Engineering focus:** API integration, client-side routing, asynchronous state management, data identity matching, and responsive design.
 
-[Explore Westeros Wiki](https://got-wiki-iota.vercel.app) · [Source Code](https://github.com/Aycan-Kurt/got-wiki)
+[Live Application](https://got-wiki-iota.vercel.app) · [Source Code](https://github.com/Aycan-Kurt/got-wiki)
 
 ### AI Flight Agent — AI-Assisted Travel Workflows
 
-**React / Spring Boot / Spring AI / MCP**
+**React · Spring Boot · Spring AI · MCP**
 
-An AI-powered flight booking and check-in assistant exploring the integration of frontend applications, backend services, and AI-assisted workflows.
+An AI-assisted flight booking and check-in application exploring the integration of frontend interfaces, backend services, and intelligent workflows.
 
 [View Repository](https://github.com/Aycan-Kurt/ai-flight-agent)
 
@@ -48,13 +48,35 @@ An AI-powered flight booking and check-in assistant exploring the integration of
 
 **Backend Development · Microservices**
 
-A hotel booking system exploring service-oriented application architecture and backend development.
+A hotel booking application exploring service-oriented backend architecture and the organization of distributed application components.
 
 [View Repository](https://github.com/Aycan-Kurt/hotel-booking-system)
 
 ---
 
-## 02 / Engineering Toolkit
+## 02 / Collaborative Work
+
+### AI & Technology Academy — Bootcamp Team 88
+
+**Artificial Intelligence · Team Project**
+
+A collaborative project associated with the AI and Technology Academy bootcamp.
+
+An opportunity to experience collaborative development, shared project responsibilities, and software development in a team environment.
+
+[Explore Team Repository](https://github.com/barisdurek/yzta-bootcamp-team88)
+
+### VoiceOps — Google Hackathon
+
+**Hackathon · Collaborative Development**
+
+A team hackathon project representing another part of my experience working on software in a collaborative setting.
+
+[Explore Team Repository](https://github.com/fkaanc/voiceops_hackathon_google)
+
+---
+
+## 03 / Engineering Toolkit
 
 | Area | Technologies |
 |---|---|
@@ -63,31 +85,37 @@ A hotel booking system exploring service-oriented application architecture and b
 | Backend | Spring Boot, .NET, REST APIs |
 | Databases | MySQL, PostgreSQL |
 | Development | Git, GitHub, Docker, VS Code, IntelliJ IDEA |
-| Exploring | Artificial Intelligence, Computer Vision, UI/UX |
+| Interests | Artificial Intelligence, Computer Vision, UI/UX |
 
 ---
 
-## 03 / How I Approach Software
+## 04 / How I Approach Software
 
-I care about more than getting something to run.
+**Understand before building.** Define the problem, constraints, and expected behavior before adding features.
 
-**Understand the problem.** Define what the application actually needs to do before adding features.
+**Design for people.** Consider how users navigate, interact with, and understand an application.
 
-**Design for people.** Consider how users navigate, interact with, and understand a system.
+**Keep the structure intentional.** Organize responsibilities clearly so the code remains maintainable.
 
-**Build with structure.** Keep responsibilities clear and code maintainable as a project grows.
+**Test, observe, improve.** Treat unexpected behavior and edge cases as opportunities to make the application better.
 
-**Test and refine.** Treat unexpected behavior and edge cases as part of development, not as afterthoughts.
-
-These principles continue to evolve through each project I build.
+These are principles I continue to develop through every project.
 
 ---
 
-## 04 / Elsewhere
+## 05 / Learning & Development
 
-**[Interactive Portfolio](https://ayos-portfolio-jet.vercel.app)**
+**AI and Technology Academy — 2025–2026**
 
-**[GitHub Repositories](https://github.com/Aycan-Kurt?tab=repositories)**
+Successfully completed the **Artificial Intelligence Training Program**, graduating in October 2026.
+
+My interests continue to grow around applied AI, software architecture, and building practical applications that connect different areas of technology.
+
+---
+
+## 06 / Elsewhere
+
+[Interactive Portfolio](https://ayos-portfolio-jet.vercel.app) · [GitHub Repositories](https://github.com/Aycan-Kurt?tab=repositories)
 
 ---
 
