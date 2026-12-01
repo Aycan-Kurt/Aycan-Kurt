@@ -2,7 +2,18 @@
 
 **Software Engineering Student @ Yaşar University**
 
-*Creative interfaces. Thoughtful engineering. Real-world applications.*
+<img src="https://readme-typing-svg.demolab.com?font=Courgette&size=19&duration=3500&pause=1300&color=B49AD6&vCenter=true&width=320&height=40&lines=Exploring+applied+AI." alt="Exploring applied AI" />
+
+<p>
+  <a href="https://ayos-portfolio-jet.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-AyOS-8461B8?style=flat-square&labelColor=29243A&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/Aycan-Kurt?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projects-8461B8?style=flat-square&labelColor=29243A&logo=github&logoColor=white" alt="GitHub Projects"/>
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Aycan-Kurt&label=Profile%20Views&color=B49AD6&style=flat-square" alt="Profile Views"/>
 
 I enjoy building software that combines technical functionality with engaging user experiences.
 
@@ -78,14 +89,27 @@ A team hackathon project representing another part of my experience working on s
 
 ## 03 / Engineering Toolkit
 
-| Area | Technologies |
-|---|---|
-| Programming | Java, Python, JavaScript, C# |
-| Frontend | React, HTML, CSS, Tailwind CSS, Vite |
-| Backend | Spring Boot, .NET, REST APIs |
-| Databases | MySQL, PostgreSQL |
-| Development | Git, GitHub, Docker, VS Code, IntelliJ IDEA |
-| Interests | Artificial Intelligence, Computer Vision, UI/UX |
+**Languages & Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,py,js,cs,html,css,react,tailwind,vite&perline=9&theme=light" alt="Java, Python, JavaScript, C#, HTML, CSS, React, Tailwind CSS, Vite" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,dotnet,mysql,postgres&perline=9&theme=light" alt="Spring Boot, .NET, MySQL, PostgreSQL" />
+</p>
+
+**Development Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,clion,postman,docker,git,github&perline=8&theme=light" alt="VS Code, IntelliJ IDEA, PyCharm, CLion, Postman, Docker, Git, GitHub" />
+</p>
+
+**Additional Tools**
+
+MySQL Workbench · Visual Paradigm · Apache NetBeans · Code::Blocks · Dev-C++ · Git Bash · GitHub Desktop · Sourcetree · JetBrains Toolbox · MinGW
 
 ---
 
